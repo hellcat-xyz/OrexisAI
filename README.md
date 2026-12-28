@@ -1,3 +1,5 @@
+# ---------- WIP ----------
+
 # Gemini AI Agent setup
 
 The AI Agent chat sends each saved conversation to Gemini from the Node.js server, then stores both the client command and Gemini reply in PostgreSQL.
